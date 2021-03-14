@@ -1,0 +1,1 @@
+This page has been moved : [https://github.com/VoodooTeam/Unity-Gaming-Platform-Package/wiki/Addressables-and-AssetBundles](https://github.com/VoodooTeam/Unity-Gaming-Platform-Package/wiki/Addressables-and-AssetBundles)
